@@ -4,10 +4,17 @@
     <title>Blender 3D Modeling &amp; Animation Hub</title>
     <link>https://blender-3d-modeling-animation-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:42:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:55:55 GMT</lastBuildDate>
     <atom:link href="https://blender-3d-modeling-animation-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: r/programming Rendering Architecture (Reddit)</title>
+      <link>https://www.reddit.com/r/programming/</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/blender-3d-modeling-animation-hub/#blender-3d-modeling-animation-hub-reddit-25-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:55:55 GMT</pubDate>
+      <description>Newly verified community added to Blender 3D Modeling &amp; Animation Hub: Technical discussions on spatial acceleration structures (BVH), ray tracing hardware, and algorithms.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Tech Community Discord (Discord)</title>
       <link>https://discord.gg/tech</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/blender-3d-modeling-animation-hub/#blender-3d-modeling-animation-hub-discord-24-2026-12-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/blender-3d-modeling-animation-hub/#blender-3d-modeling-animation-hub-reddit-1-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 07:26:08 GMT</pubDate>
       <description>Newly verified community added to Blender 3D Modeling &amp; Animation Hub: The central community for Blender 3D modeling, geometry nodes, sculpting, rigging, and Cycles rendering.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/linux Open Source OS (Reddit)</title>
-      <link>https://www.reddit.com/r/linux/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/blender-3d-modeling-animation-hub/#blender-3d-modeling-animation-hub-reddit-20260929-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:05:05 GMT</pubDate>
-      <description>Newly verified community added to Blender 3D Modeling &amp; Animation Hub: All aspects of the GNU/Linux operating system, kernel developments, desktop environments, and server administration.</description>
     </item>
   </channel>
 </rss>

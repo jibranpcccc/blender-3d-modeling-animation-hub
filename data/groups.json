@@ -1,5 +1,24 @@
 [
   {
+    "id": "blender-3d-modeling-animation-hub-reddit-25",
+    "title": "r/programming Rendering Architecture",
+    "platform": "Reddit",
+    "category": "Programming",
+    "memberCount": "5,800,000+ members",
+    "description": "Technical discussions on spatial acceleration structures (BVH), ray tracing hardware, and algorithms.",
+    "joinUrl": "https://www.reddit.com/r/programming/",
+    "tags": [
+      "programming",
+      "raytracing",
+      "bvh",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "blender-3d-modeling-animation-hub-discord-24",
     "title": "Tech Community Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -733,24 +752,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "blender-3d-modeling-animation-hub-reddit-25",
-    "title": "r/programming Rendering Architecture",
-    "platform": "Reddit",
-    "category": "Programming",
-    "memberCount": "5,800,000+ members",
-    "description": "Technical discussions on spatial acceleration structures (BVH), ray tracing hardware, and algorithms.",
-    "joinUrl": "https://www.reddit.com/r/programming/",
-    "tags": [
-      "programming",
-      "raytracing",
-      "bvh",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "blender-3d-modeling-animation-hub-forum-26",
